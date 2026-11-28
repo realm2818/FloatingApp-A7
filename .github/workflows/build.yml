@@ -26,7 +26,7 @@ jobs:
       - name: Cari proyek
         id: proj
         run: |
-          if [ -f FloatingAppA10-7.zip ]; then
+          if [ -f FloatingAppA7.zip ]; then
             unzip -o -q FloatingAppA10-7.zip
           fi
           SETTINGS=$(grep -rl --include=settings.gradle 'rootProject.name' . | head -n 1 || true)
